@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Read the Awesome EDS Wiki
+    url: https://github.com/Gamedirection/awesome-eds/wiki
+    about: Browse the research library, classification updates and community links first.
+  - name: Places to connect with other people
+    url: https://github.com/Gamedirection/awesome-eds/wiki/Community-and-Support
+    about: For peer support or personal questions, these communities are a better place than this issue tracker.

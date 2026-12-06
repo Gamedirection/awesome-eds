@@ -11,6 +11,10 @@ Thank you for helping build an independent research index. All contributions mus
 
 Do not submit personal health information, unpublished private materials, protected datasets, copied full articles, unverified allegations, advertisements, or diagnostic/treatment requests.
 
+## Opening an issue
+
+Go to [New issue](https://github.com/Gamedirection/awesome-eds/issues/new/choose) and choose a form: site problem, classification suggestion, outdated information, source submission, source concern or correction, research question, community suggestion, maintainer request, or other feedback. You need a free GitHub account. You do not need to know how to code.
+
 ## Workflow
 
 1. Open an issue using the appropriate template. Search the existing catalog first.

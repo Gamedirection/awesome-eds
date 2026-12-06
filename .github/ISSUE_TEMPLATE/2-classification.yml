@@ -1,0 +1,45 @@
+name: Classification suggestion
+description: Suggest a change or addition about how EDS or HSD is classified, including the 2026 updates.
+title: "[Classification]: "
+labels: ["classification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for changes to diagnostic criteria, subtype names or classification frameworks.
+        Please link to a public source (a paper, an official announcement or an organization's page).
+        Do not include personal health information or ask for a diagnosis.
+  - type: input
+    id: page
+    attributes:
+      label: Which page or catalog record does this affect?
+      description: For example, Classification Updates, or a record ID such as EDS-003. Leave blank if you are not sure.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What is your suggestion?
+      description: Describe what should change, be added or be explained better.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Links to the paper, announcement or official page that supports this. One per line.
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Does this apply to a specific country or health system?
+      options:
+        - Applies everywhere / international
+        - United States
+        - United Kingdom
+        - Another country (say which below)
+        - Not sure
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Uncertainty, open questions, or the country if you chose "Another country".

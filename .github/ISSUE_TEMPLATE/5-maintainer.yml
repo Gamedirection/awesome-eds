@@ -1,0 +1,46 @@
+name: Request to become a maintainer
+description: Offer to help keep the hub up to date. You do not need to know how to code.
+title: "[Maintainer request]: "
+labels: ["maintainer-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for offering to help. Maintainers add new research, check sources and track classification changes.
+        After one or two of your pull requests are merged, we can add you as a maintainer.
+        You do not need to share any medical information or say whether you have EDS.
+        Please read the [Code of Conduct](https://github.com/Gamedirection/awesome-eds/blob/main/CODE_OF_CONDUCT.md) and [Governance](https://github.com/Gamedirection/awesome-eds/blob/main/GOVERNANCE.md) first.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: How would you like to help?
+      options:
+        - label: Find and add new research
+        - label: Check sources, links and details
+        - label: Track classification changes and news
+        - label: Review issues and pull requests
+        - label: Improve writing, accessibility or design
+        - label: Technical work (tools, validation, the wiki)
+  - type: textarea
+    id: background
+    attributes:
+      label: Relevant experience (optional)
+      description: For example, research, healthcare, library or writing experience, or lived experience you are comfortable sharing in public. None is required.
+  - type: input
+    id: prs
+    attributes:
+      label: Links to your pull requests or issues here (optional)
+  - type: input
+    id: time
+    attributes:
+      label: About how much time could you give? (optional)
+      placeholder: For example, an hour a week
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I have read the Code of Conduct and the Governance document.
+          required: true
+        - label: I will disclose any conflicts of interest (for example, working for a company or organization with an interest in EDS).
+          required: true

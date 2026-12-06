@@ -1,0 +1,31 @@
+name: Outdated information or news
+description: Something on the site is out of date, or there is new news, research or guidance we should reflect.
+title: "[Outdated]: "
+labels: ["outdated"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Research and guidance about EDS and HSD change often. Thank you for helping keep this current.
+        Please link to public sources only, and do not include personal health information.
+  - type: input
+    id: page
+    attributes:
+      label: Which page or record is out of date?
+      description: Paste a link, a page name, or a record ID such as EDS-005.
+    validations:
+      required: true
+  - type: textarea
+    id: whats-old
+    attributes:
+      label: What is out of date?
+      description: Quote or describe the part that needs updating.
+    validations:
+      required: true
+  - type: textarea
+    id: whats-new
+    attributes:
+      label: What is the newer information?
+      description: Include links to the new paper, guidance, announcement or news article, and its date.
+    validations:
+      required: true

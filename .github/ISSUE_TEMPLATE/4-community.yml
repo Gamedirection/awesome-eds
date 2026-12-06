@@ -1,0 +1,40 @@
+name: Community or organization suggestion
+description: Suggest a support community, patient organization or research tool for the Community and Support page.
+title: "[Community]: "
+labels: ["community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions are listed on the [Community and Support](https://github.com/Gamedirection/awesome-eds/wiki/Community-and-Support) page. Listing is not an endorsement.
+        We do not list individual doctors, clinics, paid services or fundraising pages.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Online community (Reddit, forum, group)
+        - Patient organization or charity
+        - Research tool or database
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who is it for, and why is it useful?
+      description: For example, the region it covers or the EDS type it focuses on.
+    validations:
+      required: true

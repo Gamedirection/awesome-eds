@@ -1,0 +1,15 @@
+name: Other question or feedback
+description: Anything that does not fit the other forms.
+title: "[Feedback]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This hub cannot give medical advice or help with a personal diagnosis. Please do not include personal health information.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your question or feedback
+    validations:
+      required: true

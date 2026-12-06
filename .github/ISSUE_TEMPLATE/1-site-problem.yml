@@ -1,0 +1,37 @@
+name: Problem with the site or wiki
+description: A broken link, missing image, page that does not load, or something hard to read or use.
+title: "[Site problem]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. You do not need any technical knowledge to fill this in.
+        Please do not include personal health information.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: Paste the link to the page, or type its name.
+      placeholder: https://github.com/Gamedirection/awesome-eds/wiki/Research-Library
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - A link does not work
+        - An image does not show
+        - The page does not load or looks broken
+        - Hard to read or use (accessibility)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Tell us what you saw. If you can, say which device and browser you used.
+    validations:
+      required: true
