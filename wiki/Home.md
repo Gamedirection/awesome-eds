@@ -11,7 +11,7 @@ This hub is intended to support independent research and informed conversations.
 | Audience | Explore | Designed for |
 |---|---|---|
 | 🔬 Researchers | [For Researchers](For-Researchers) | Primary research, methods, genetics, data and evidence gaps |
-| 📖 Patients and caregivers | [For Patients](For-Patients) | Accessible resources, research literacy and terminology |
+| 📖 Patients and caregivers | [For Patients](For-Patients) · [Community and Support](Community-and-Support) | Accessible resources, research literacy, terminology and places to connect |
 | 🩺 Doctors and healthcare professionals | [For Doctors](For-Doctors) | Clinical references, guidelines and evidence limitations |
 
 ## Explore by topic

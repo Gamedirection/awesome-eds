@@ -5,6 +5,7 @@
   - [For Researchers](For-Researchers)
   - [For Patients](For-Patients)
   - [For Doctors](For-Doctors)
+  - [Community and Support](Community-and-Support)
 - **Explore research**
   - [Research Library](Research-Library)
   - [Classification](Classification)

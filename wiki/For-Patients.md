@@ -4,7 +4,7 @@
 
 > Generated from the catalog. Indexing is not endorsement. R is topic relevance; U is unassessed; N/A is not an empirical appraisal. Seed records have not undergone independent full-text appraisal or comprehensive integrity checks. Read the original.
 
-Start with accessible resources and the [Reading Research](Reading-Research) guide. Use sources for education and conversations with a qualified clinician, not self-diagnosis or decisions to change care. Research papers can be technical; inclusion does not mean a finding applies to you.
+Start with accessible resources and the [Reading Research](Reading-Research) guide. Use sources for education and conversations with a qualified clinician, not self-diagnosis or decisions to change care. Research papers can be technical; inclusion does not mean a finding applies to you. To connect with others and continue your own research, see [Community and Support](Community-and-Support).
 
 ## Classification and terminology
 

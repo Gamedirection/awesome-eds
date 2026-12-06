@@ -15,7 +15,7 @@ Browse the published [GitHub Wiki](https://github.com/Gamedirection/awesome-eds/
 | Audience | Starting page | Purpose |
 |---|---|---|
 | Researchers | [For Researchers](wiki/For-Researchers.md) | Literature, study methods, datasets and research questions |
-| Patients and caregivers | [For Patients](wiki/For-Patients.md) | Accessible education and reading research |
+| Patients and caregivers | [For Patients](wiki/For-Patients.md) · [Community and Support](wiki/Community-and-Support.md) | Accessible education, reading research and places to connect |
 | Doctors and healthcare professionals | [For Doctors](wiki/For-Doctors.md) | Clinical references and subtype-specific research |
 
 Explore the [Wiki home](wiki/Home.md), [research library](wiki/Research-Library.md), [evidence rating guide](wiki/Evidence-Ratings.md), [source concerns](wiki/Source-Concerns.md), [ethics policy](wiki/Ethics-and-Governance.md) and [catalog coverage](wiki/Catalog-Coverage.md).
