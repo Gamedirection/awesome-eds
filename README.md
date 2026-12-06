@@ -4,11 +4,13 @@
 
 **Discover evidence. Read critically. Contribute responsibly.**
 
+**[Read the Awesome EDS Wiki →](https://github.com/Gamedirection/awesome-eds/wiki)**
+
 This project connects people to scientific literature, clinical references, research data and accessible educational resources. It does not diagnose, prescribe, recommend specific providers or replace medical judgment. It is not affiliated with any medical organization and is not a systematic review.
 
 ## Start here
 
-The Markdown files in `wiki/` are the source of truth for the public GitHub Wiki. Until the Wiki is published, the following source links can be browsed in the repository. Wiki-internal navigation is designed for the published Wiki.
+Browse the published [GitHub Wiki](https://github.com/Gamedirection/awesome-eds/wiki). The Markdown files in `wiki/` are its source of truth; the links below open those source files in the repository. Wiki-internal navigation is designed for the published Wiki.
 
 | Audience | Starting page | Purpose |
 |---|---|---|
