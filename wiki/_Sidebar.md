@@ -1,0 +1,28 @@
+**Awesome EDS**
+
+- [Home](Home)
+- **Start by audience**
+  - [For Researchers](For-Researchers)
+  - [For Patients](For-Patients)
+  - [For Doctors](For-Doctors)
+- **Explore research**
+  - [Research Library](Research-Library)
+  - [Classification](Classification)
+  - [Classification Updates](Classification-Updates)
+  - [Subtype Research Map](Subtype-Research-Map)
+  - [Genetics and Mechanisms](Genetics-and-Mechanisms)
+  - [Clinical References](Clinical-References)
+  - [Epidemiology and Lived Experience](Epidemiology-and-Lived-Experience)
+  - [Associated Conditions](Associated-Conditions)
+  - [Rehabilitation and Symptom Research](Rehabilitation-and-Symptom-Research)
+  - [Interventions and Safety](Interventions-and-Safety)
+  - [Research Gaps](Research-Gaps)
+  - [Databases and Data](Databases-and-Data)
+  - [Catalog Coverage](Catalog-Coverage)
+- **Evaluate and contribute**
+  - [Reading Research](Reading-Research)
+  - [Research Methods](Research-Methods)
+  - [Evidence Ratings](Evidence-Ratings)
+  - [Source Concerns](Source-Concerns)
+  - [Ethics and Governance](Ethics-and-Governance)
+  - [Contributing](Contributing)

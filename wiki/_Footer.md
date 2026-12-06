@@ -1,0 +1,1 @@
+Independent educational research index · Not a diagnostic tool or clinical decision system · [Home](Home) · [Rating guide](Evidence-Ratings) · [Ethics](Ethics-and-Governance) · [Contributing](Contributing)

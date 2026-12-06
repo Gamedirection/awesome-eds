@@ -1,0 +1,974 @@
+[
+  {
+    "id": "EDS-001",
+    "title": "2017 international classification of the Ehlers-Danlos syndromes",
+    "year": 2017,
+    "design": "Expert classification",
+    "topic": "Classification and terminology",
+    "scope": "All EDS; hEDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28306229/",
+    "flags": [
+      "Historical framework; partly superseded"
+    ],
+    "context": "Foundational 2017 classification; consult the 2026 update for monogenic naming and the transition notice for hEDS/HSD. DOI 10.1002/ajmg.c.31552.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-002",
+      "EDS-003",
+      "EDS-008"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-002",
+    "title": "Framework for classification of joint hypermobility and related conditions",
+    "year": 2017,
+    "design": "Expert framework",
+    "topic": "Classification and terminology",
+    "scope": "hEDS; HSD",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28145606/",
+    "flags": [
+      "2017 framework; transition pending"
+    ],
+    "context": "HSD terminology and classification background; distinguish the existing framework from the future criteria. DOI 10.1002/ajmg.c.31539.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-001",
+      "EDS-003",
+      "EDS-008"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-003",
+    "title": "A dyadic classification framework for the Ehlers-Danlos syndromes",
+    "year": 2026,
+    "design": "Expert classification",
+    "topic": "Classification and terminology",
+    "scope": "Monogenic EDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://doi.org/10.1002/ajmg.c.70042",
+    "flags": [
+      "New classification; transition"
+    ],
+    "context": "Published December 2, 2026. Consult the full framework for naming, disease boundaries and historical mappings; not a self-diagnosis tool.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-001",
+      "EDS-004",
+      "EDS-026",
+      "EDS-027"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-004",
+    "title": "A systematic scoping review of the Ehlers-Danlos syndromes: methodology and search results",
+    "year": 2026,
+    "design": "Scoping review",
+    "topic": "Classification and terminology",
+    "scope": "Genetically defined EDS",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://doi.org/10.1002/ajmg.c.70023",
+    "flags": [
+      "Evidence map; not efficacy review"
+    ],
+    "context": "Literature search through March 2026; use as a bibliography discovery starting point, not proof of treatment efficacy.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-003",
+      "EDS-027"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-005",
+    "title": "Hypermobile Ehlers-Danlos syndrome (GeneReviews)",
+    "year": 2024,
+    "design": "Clinical reference",
+    "topic": "Clinical references",
+    "scope": "hEDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK1279/",
+    "flags": [
+      "Predates 2026 update"
+    ],
+    "context": "Clinical reference updated February 22, 2024; cross-check forthcoming hEDS/HSD guidance.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-002",
+      "EDS-008",
+      "EDS-026"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-006",
+    "title": "Classic Ehlers-Danlos syndrome (GeneReviews)",
+    "year": 2024,
+    "design": "Clinical reference",
+    "topic": "Clinical references",
+    "scope": "cEDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK1244/",
+    "flags": [
+      "Predates 2026 update"
+    ],
+    "context": "Updated February 1, 2024; cross-check new gene-specific classification and management papers.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-003",
+      "EDS-027"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-007",
+    "title": "Vascular Ehlers-Danlos syndrome (GeneReviews)",
+    "year": 2025,
+    "design": "Clinical reference",
+    "topic": "Clinical references",
+    "scope": "vEDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK1494/",
+    "flags": [
+      "Predates 2026 update"
+    ],
+    "context": "Updated April 10, 2025; cross-check 2026 COL3A1-related guidance; subtype-specific safety matters.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-003",
+      "EDS-016",
+      "EDS-027"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-008",
+    "title": "Pediatric joint hypermobility: a diagnostic framework and narrative review",
+    "year": 2023,
+    "design": "Framework / narrative review",
+    "topic": "Classification and terminology",
+    "scope": "Children; HSD/hEDS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37143135/",
+    "flags": [
+      "Predates 2026 update"
+    ],
+    "context": "Pediatric-specific framework, not an adult diagnostic checklist. DOI 10.1186/s13023-023-02717-2.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-009",
+    "title": "Diagnosed prevalence of EDS and HSD in Wales: national electronic cohort and case-control comparison",
+    "year": 2019,
+    "design": "Cohort / case-control",
+    "topic": "Epidemiology and lived experience",
+    "scope": "EDS; historical JHS codes",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31685485/",
+    "flags": [
+      "Population and coding limits"
+    ],
+    "context": "Measures coded diagnoses in Wales, not worldwide or undiagnosed prevalence; historical joint hypermobility syndrome coding matters.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-022",
+      "EDS-024"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-010",
+    "title": "Exercise and rehabilitation in people with Ehlers-Danlos syndrome: a systematic review",
+    "year": 2022,
+    "design": "Systematic review",
+    "topic": "Rehabilitation and symptom research",
+    "scope": "EDS/HSD; rehabilitation",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35756986/",
+    "flags": [
+      "Limited evidence (authors report)"
+    ],
+    "context": "Authors report substantial risk of bias in much nonrandomized evidence and call for stronger trials. Not an exercise prescription.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-011",
+      "EDS-025"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-011",
+    "title": "Physical therapy interventions in generalized HSD and hEDS: a scoping review",
+    "year": 2024,
+    "design": "Scoping review",
+    "topic": "Rehabilitation and symptom research",
+    "scope": "hEDS; generalized HSD",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37231592/",
+    "flags": [
+      "Evidence mapping"
+    ],
+    "context": "Maps intervention literature; do not infer universal effectiveness or safety from inclusion alone.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-010"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-012",
+    "title": "The co-existence of EDS and postural orthostatic tachycardia syndrome: a systematic review",
+    "year": 2026,
+    "design": "Systematic review",
+    "topic": "Associated conditions",
+    "scope": "EDS; POTS",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 4,
+    "relevance_rationale": "Associated condition studied in relation to EDS/HSD",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42398445/",
+    "flags": [
+      "Heterogeneous populations; conflicts disclosed"
+    ],
+    "context": "Estimates vary by sampled population; co-occurrence does not establish causation. See the paper for author disclosures.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-014",
+      "EDS-030"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-013",
+    "title": "Hypermobile EDS and disorders of the gastrointestinal tract: what the gastroenterologist needs to know",
+    "year": 2022,
+    "design": "Review",
+    "topic": "Associated conditions",
+    "scope": "hEDS/HSD; gastrointestinal",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 4,
+    "relevance_rationale": "Associated condition studied in relation to EDS/HSD",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35750466/",
+    "flags": [
+      "Association, not causation"
+    ],
+    "context": "Clinical literature on GI manifestations and mechanisms; do not assume all GI symptoms arise from EDS.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-012",
+      "EDS-014"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-014",
+    "title": "Prevalence of mast cell activation disorders and hereditary alpha tryptasemia among patients with POTS and EDS: a systematic review",
+    "year": 2025,
+    "design": "Systematic review",
+    "topic": "Associated conditions",
+    "scope": "EDS; POTS; mast cell disorders; HαT",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 4,
+    "relevance_rationale": "Associated condition studied in relation to EDS/HSD",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40185471/",
+    "flags": [
+      "Definitions matter"
+    ],
+    "context": "Relevant to proposed overlap; check inclusion criteria and diagnostic definitions before interpreting any relationship. No established triad is assumed.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-012",
+      "EDS-030"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-015",
+    "title": "Craniocervical instability in EDS: a systematic review of diagnostic and surgical treatment criteria",
+    "year": 2022,
+    "design": "Systematic review",
+    "topic": "Associated conditions",
+    "scope": "EDS; CCI",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 4,
+    "relevance_rationale": "Associated condition studied in relation to EDS/HSD",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35195459/",
+    "flags": [
+      "Limited evidence (authors report)"
+    ],
+    "context": "Authors identify limited high-quality prospective evidence and a lack of consensus. Not an imaging or surgical eligibility tool.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-005"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-016",
+    "title": "Effect of celiprolol on prevention of cardiovascular events in vascular EDS: randomized open trial with blinded endpoints",
+    "year": 2010,
+    "design": "Randomized trial",
+    "topic": "Interventions and safety",
+    "scope": "vEDS",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/20825986/",
+    "flags": [
+      "Correction noted on PubMed; study limitations"
+    ],
+    "context": "Small, open-label trial stopped early; PubMed notes a dosage correction. Locate the publisher correction before quoting the paper; not prescribing guidance.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-007"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-017",
+    "title": "Recommendations for anesthesia and perioperative management in patients with EDS",
+    "year": 2014,
+    "design": "Review / recommendations",
+    "topic": "Interventions and safety",
+    "scope": "EDS; perioperative care",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25053156/",
+    "flags": [
+      "Older guidance; limited evidence (authors report)"
+    ],
+    "context": "Authors describe evidence largely from case reports, small series and expert opinion. Compare newer guidance and subtype-specific applicability.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-018",
+      "EDS-019"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-018",
+    "title": "Anesthesia clinical practice guidelines for EDS: a modified Delphi survey",
+    "year": 2026,
+    "design": "Delphi consensus",
+    "topic": "Interventions and safety",
+    "scope": "EDS; perioperative care",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42878823/",
+    "flags": [
+      "Expert consensus; evidence gaps"
+    ],
+    "context": "Consensus-based recommendations from an expert panel; not a substitute for individual perioperative planning.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-017"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-019",
+    "title": "Management of childbearing with hEDS and HSD: a scoping review and expert co-creation of evidence-based clinical guidelines",
+    "year": 2024,
+    "design": "Scoping review / consensus",
+    "topic": "Interventions and safety",
+    "scope": "hEDS/HSD; pregnancy and postpartum",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38748660/",
+    "flags": [
+      "Limited evidence (authors report); conflicts disclosed"
+    ],
+    "context": "Scope is hEDS/HSD, not all EDS. Authors report limited high-quality evidence and disclose relevant interests.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-017"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-020",
+    "title": "Complex genetics and regulatory drivers of hEDS: insights from genome-wide association study meta-analysis",
+    "year": 2025,
+    "design": "Preprint / GWAS",
+    "topic": "Genetics and mechanisms",
+    "scope": "hEDS",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41001447/",
+    "flags": [
+      "Preprint; version check needed"
+    ],
+    "context": "The indexed 2025 version is a medRxiv preprint. Check whether a peer-reviewed version exists; candidate associations do not establish a diagnostic genetic test.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-021"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-021",
+    "title": "Multi-system genetic architecture of hEDS: integrating machine learning with subject-level genomic analysis",
+    "year": 2026,
+    "design": "Genetic association study",
+    "topic": "Genetics and mechanisms",
+    "scope": "hEDS",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41751595/",
+    "flags": [
+      "Independent validation needed (authors report)"
+    ],
+    "context": "Exploratory associations; authors call for validation and functional studies. Not a clinical genetic test.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-020"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-022",
+    "title": "The diagnostic journey in adults with hEDS and HSD",
+    "year": 2022,
+    "design": "Qualitative synthesis",
+    "topic": "Epidemiology and lived experience",
+    "scope": "Adults; hEDS/HSD",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34739411/",
+    "flags": [
+      "Qualitative evidence"
+    ],
+    "context": "Synthesis of patient and health-system experiences; useful for understanding barriers, not disease prevalence or causality.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-023",
+      "EDS-024"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-023",
+    "title": "Patient experiences of receiving a diagnosis of hEDS",
+    "year": 2024,
+    "design": "Patient survey",
+    "topic": "Epidemiology and lived experience",
+    "scope": "hEDS; patient experience",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38545882/",
+    "flags": [
+      "Survey; sampling limitations"
+    ],
+    "context": "Patient-reported impact of diagnosis; selection and recall are important when interpreting findings.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-022"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-024",
+    "title": "The lived experience of hEDS and HSD in the United Kingdom: national cross-sectional survey",
+    "year": 2026,
+    "design": "Cross-sectional survey",
+    "topic": "Epidemiology and lived experience",
+    "scope": "hEDS/HSD; UK",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41928730/",
+    "flags": [
+      "Survey; recruitment limitations"
+    ],
+    "context": "Online survey disseminated via support-organization social media; not representative population prevalence.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-022",
+      "EDS-009"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-025",
+    "title": "Psychological interventions for pain, fatigue, anxiety, depression and quality of life in HSD and EDS: systematic review",
+    "year": 2024,
+    "design": "Systematic review",
+    "topic": "Rehabilitation and symptom research",
+    "scope": "EDS/HSD; psychological interventions",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38091036/",
+    "flags": [
+      "Outcome-specific evidence"
+    ],
+    "context": "Evaluates supportive interventions; does not imply that connective tissue conditions or symptoms are psychological in origin.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-010"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-026",
+    "title": "Understanding the changes to EDS and HSD",
+    "year": 2026,
+    "design": "Organizational explainer",
+    "topic": "Classification and terminology",
+    "scope": "EDS/HSD",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "N/A",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://www.ehlers-danlos.com/understanding-the-changes-to-eds-and-hsd/",
+    "flags": [
+      "Secondary explainer; transition"
+    ],
+    "context": "Updated December 2, 2026. Explains published changes and planned releases; cite primary journal papers for formal clinical claims.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-003",
+      "EDS-027"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-027",
+    "title": "The Road to 2026: publication and research index",
+    "year": 2026,
+    "design": "Organizational publication index",
+    "topic": "Classification and terminology",
+    "scope": "EDS/HSD",
+    "audiences": [
+      "researchers",
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "N/A",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://www.ehlers-danlos.com/road-to-2026/",
+    "flags": [
+      "Living page; check release status"
+    ],
+    "context": "Links classification, subtype papers and future work. Scheduled publications are not available evidence until published.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-003",
+      "EDS-004"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-028",
+    "title": "Ehlers-Danlos syndrome (MedlinePlus Genetics)",
+    "year": null,
+    "design": "Patient education",
+    "topic": "Clinical references",
+    "scope": "EDS",
+    "audiences": [
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "N/A",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://medlineplus.gov/genetics/condition/ehlers-danlos-syndrome/",
+    "flags": [
+      "2017 terminology; check updates"
+    ],
+    "context": "Accessible background and illustrations; classification descriptions may predate the new framework.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-026"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-029",
+    "title": "Ehlers-Danlos syndrome (MedlinePlus)",
+    "year": null,
+    "design": "Patient education",
+    "topic": "Clinical references",
+    "scope": "EDS",
+    "audiences": [
+      "patients",
+      "doctors"
+    ],
+    "relevance": 5,
+    "relevance_rationale": "Direct EDS/HSD scope",
+    "quality": "N/A",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://medlineplus.gov/ehlersdanlossyndrome.html",
+    "flags": [
+      "General educational summary"
+    ],
+    "context": "Accessible starting point and links to further sources; not a substitute for current primary literature.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-028"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  },
+  {
+    "id": "EDS-030",
+    "title": "The investigation and management of abdominopelvic vascular compression syndromes in EDS and HSD",
+    "year": 2026,
+    "design": "Systematic review",
+    "topic": "Associated conditions",
+    "scope": "EDS/HSD; vascular compression",
+    "audiences": [
+      "researchers",
+      "doctors"
+    ],
+    "relevance": 4,
+    "relevance_rationale": "Associated condition studied in relation to EDS/HSD",
+    "quality": "U",
+    "review_status": "indexed_only",
+    "integrity_status": "not_checked",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41924132/",
+    "flags": [
+      "Limited direct evidence (authors report)"
+    ],
+    "context": "Only a small subset of included studies directly addressed these syndromes in EDS/HSD; no causal or procedure-safety conclusions should be generalized.",
+    "indexed_on": "2026-12-06",
+    "reviewed_on": null,
+    "reviewers": [],
+    "assessment": null,
+    "related_ids": [
+      "EDS-012",
+      "EDS-014"
+    ],
+    "integrity_checked_on": null,
+    "integrity_links": []
+  }
+]
